@@ -1,0 +1,93 @@
+{
+  "category_status_counts": {
+    "device_cores": {
+      "422": 8
+    },
+    "device_string_fields": {
+      "400": 8
+    },
+    "fingerprint_checks": {
+      "400": 5
+    },
+    "fingerprint_metrics": {
+      "409": 7,
+      "429": 1
+    },
+    "injection_strings": {
+      "429": 8
+    },
+    "invalid_miner": {
+      "400": 8
+    },
+    "missing_fields": {
+      "400": 3,
+      "409": 5
+    },
+    "non_json_body": {
+      "400": 6
+    },
+    "oversized_inputs": {
+      "400": 1,
+      "429": 3
+    },
+    "public_key_strings": {
+      "400": 6,
+      "429": 1
+    },
+    "report_string_fields": {
+      "400": 8
+    },
+    "signals_macs": {
+      "400": 8
+    },
+    "signals_string_fields": {
+      "400": 8
+    },
+    "signature_strings": {
+      "400": 6,
+      "429": 1
+    },
+    "top_level_type": {
+      "400": 8
+    },
+    "well_shaped_invalid_nonce": {
+      "429": 8
+    },
+    "wrong_section_type": {
+      "400": 8
+    },
+    "wrong_top_level_type": {
+      "400": 8
+    }
+  },
+  "finished_utc": "2026-05-31T13:59:43+00:00",
+  "http_status_counts": {
+    "400": 91,
+    "409": 12,
+    "422": 8,
+    "429": 22
+  },
+  "response_code_counts": {
+    "CHALLENGE_INVALID": 12,
+    "INVALID_DEVICE": 14,
+    "INVALID_DEVICE_CORES": 8,
+    "INVALID_FINGERPRINT_CHECKS": 5,
+    "INVALID_JSON_OBJECT": 14,
+    "INVALID_MINER": 15,
+    "INVALID_REPORT": 8,
+    "INVALID_SIGNALS": 10,
+    "INVALID_SIGNALS_MACS": 8,
+    "INVALID_SIGNATURE": 12,
+    "IP_RATE_LIMIT": 22,
+    "MISSING_MINER": 3,
+    "MISSING_NONCE": 2
+  },
+  "server_error_count": 0,
+  "server_errors": [],
+  "sleep_seconds_between_requests": 0.075,
+  "started_utc": "2026-05-31T13:58:22+00:00",
+  "target": "https://rustchain.org/attest/submit",
+  "total_cases": 133,
+  "transport_error_count": 0,
+  "transport_errors": []
+}
